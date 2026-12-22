@@ -1,4 +1,10 @@
 <?php
+declare(strict_types=1);
+session_set_cookie_params([
+    'httponly' => true,
+    'secure' => true,
+    'samesite' => 'Lax'
+]);
 session_start();
 /** Papar teks dengan selamat | Display text safely */
 function escape(string $text): string
