@@ -1,6 +1,18 @@
 <!-- Simulasi borang palsu tanpa token | Simulates a forged form without a token -->
+<h2>Simulasi Serangan CSRF</h2>
+<p>
+    Borang ini digunakan untuk menguji sama ada sistem berjaya
+    menolak permintaan yang tidak mempunyai token CSRF.
+</p>
+
 <form method="post" action="feedback.php">
- <input type="hidden" name="name" value="Penyerang">
- <input type="hidden" name="rating" value="1">
- <button type="submit">Tuntut hadiah anda</button>
+
+<input type="hidden" name="name" value="Penyerang">
+
+<input type="hidden" name="rating" value="1">
+
+<button type="submit">
+    Uji Borang Tanpa Token
+</button>
+
 </form>
