@@ -47,4 +47,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
  </form>
 <?php endif; ?>
 </body>
-</html>
+</html
